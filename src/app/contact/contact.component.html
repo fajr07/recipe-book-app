@@ -1,0 +1,97 @@
+<app-header></app-header>
+<div class="container">
+    <div style="height: 350px;" class="bg-success row align-items-center">
+        <div class="col-lg-2"></div>
+        <div class="col-lg-8 text-center text-light">
+            <h1>Contact Us</h1>
+            <p style="text-align: justify;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta unde esse
+                molestiae facilis cum laboriosam facere incidunt, est soluta molestias ratione. Fugiat repellat unde
+                error adipisci qui aliquam explicabo rem! Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Temporibus labore illo repellendus voluptates harum officiis hic, provident ad dignissimos in molestiae
+                iusto magnam, eius quo, neque numquam ipsam impedit assumenda? Lorem ipsum, dolor sit amet consectetur
+                adipisicing elit. Libero laborum debitis recusandae sapiente laudantium id dicta numquam! Maxime
+                aliquam, deleniti enim non tempore libero sequi. Nulla reiciendis eum debitis corporis?</p>
+        </div>
+        <div class="col-lg-2"></div>
+    </div>
+    <div style="height: 700px;" class="row align-items-center my-5">
+        <div class="col-lg-2"></div>
+        <div class="col-lg-4">
+            <h2>Get in Touch</h2>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Optio natus culpa, animi quibusdam dolore
+                numquam recusandae eos temporibus quia ut ab omnis nihil debitis rem vitae. Cum ut voluptas porro! Lorem
+                ipsum dolor sit amet consectetur adipisicing elit. Libero, unde? Inventore id sequi quibusdam debitis
+                iste obcaecati possimus, molestiae unde suscipit iure officiis dicta natus ab nostrum alias libero eum!
+            </p>
+            <div class="d-flex">
+                <div style="width: 40px; height: 40px;"
+                    class="rounded-circle bg-success d-flex justify-content-center align-items-center text-light me-3">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                    <h3>Address</h3>
+                    <p class="text-secondary">X003,New York</p>
+                </div>
+            </div>
+            <div class="d-flex">
+                <div style="width: 40px; height: 40px;"
+                    class="rounded-circle bg-success d-flex justify-content-center align-items-center text-light me-3">
+                    <i class="fa-regular fa-envelope"></i>
+                </div>
+                <div>
+                    <h3>Email</h3>
+                    <p class="text-secondary">{{demoMail}}</p>
+                </div>
+            </div>
+            <div class="d-flex">
+                <div style="width: 40px; height: 40px;"
+                    class="rounded-circle bg-success d-flex justify-content-center align-items-center text-light me-3">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+                <div>
+                    <h3>Phone Number</h3>
+                    <p class="text-secondary">987654321</p>
+                </div>
+            </div>
+            <hr>
+            <h3>Follow Us On</h3>
+            <div class="d-flex mt-2">
+                <div style="width: 40px; height: 40px;"
+                    class="rounded-circle bg-success d-flex justify-content-center align-items-center text-light me-3">
+                    <i class="fa-brands fa-twitter"></i>
+                </div>
+                <div style="width: 40px; height: 40px;" class="rounded-circle bg-success d-flex justify-content-center align-items-center text-light me-3">
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+                <div style="width: 40px; height: 40px;" class="rounded-circle bg-success d-flex justify-content-center align-items-center text-light me-3">
+                    <i class="fa-brands fa-facebook"></i>
+                </div>
+                <div style="width: 40px; height: 40px;" class="rounded-circle bg-success d-flex justify-content-center align-items-center text-light me-3">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-1"></div>
+        <div class="col-lg-4">
+            <form class="border shadow rounded p-5" [formGroup]="testyMonyForm" (ngSubmit)="addTestiMony()">
+                <h3>Client Testimonials</h3>
+                <div class="mb-3">
+                    <input type="text" class="form-control" name="name" formControlName="name" placeholder="name">
+                </div>
+                <div class="mb-3">
+                    <input type="email" class="form-control" name="email" formControlName="email" placeholder="email">
+                </div>
+                <div class="mb-3">
+                    <textarea class="form-control" name="message" formControlName="message" placeholder="Message"></textarea>
+                    <p style="text-align: justify;" class="text-secondary">
+                        By Submitting,you are agreeing the terms and conditions of our website
+                    </p>
+                    <div class="float-end">
+                        <button type="submit" class="text-light btn btn-success">Submit</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+        <div class="col-lg-1"></div>
+    </div>
+</div>

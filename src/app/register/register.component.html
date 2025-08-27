@@ -1,0 +1,59 @@
+<div class="container">
+    <div style="height: 100vh;" class="row align-items-center">
+        <div class="col-lg-2"></div>
+        <div class="col-lg-4">
+            <h1 class="text-center">Register</h1>
+            <p>Explore 100+ recipes in your hand...</p>
+            <div class="shadow border rounded p-5 mt-5">
+                <div class="mb-3 text-center">
+                    <h3><i class="fa-solid fa-utensils fa-flip"></i> Flavour-Fusion</h3>
+                </div>
+                <form [formGroup]="registerForm" (ngSubmit)="register()">
+                    <div class="mb-3 text-center">
+                        <input type="text" placeholder="Enter Your Username" class="form-control" name="name" formControlName="name">
+
+                    </div>
+                    @if (registerForm.get("name")?.errors && registerForm.get('name')?.touched) {
+                        <div class="text-danger fw-bolder">
+                            Invalid Username
+                        </div>
+                    }
+
+                    <div class="mb-3 text-center">
+                        <input type="email" placeholder="Enter Your Email" class="form-control" name="email" formControlName="email">
+
+                    </div>
+                    @if (registerForm.get("email")?.errors && registerForm.get('email')?.touched) {
+                        <div class="text-danger fw-bolder">
+                            Invalid Email
+                        </div>
+                    }
+                    <div class="mb-3 text-center">
+                        <input type="password" placeholder="Enter Your password" class="form-control" name="password" formControlName="password">
+
+                    </div>
+                    @if (registerForm.get("password")?.errors && registerForm.get('password')?.touched) {
+                        <div class="text-danger fw-bolder">
+                            Invalid password
+                        </div>
+                    }
+                    <div class="d-grid">
+                        <button class="btn btn-success" type="submit">register</button>
+
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="col-lg-2"></div>
+        <div class="col-lg-4 p-3">
+            <h1>Create Account</h1>
+            <h5>what wiil you get?</h5>
+            <ul class="mt-5">
+                <li>Different Recipes</li>
+                <li>Easy way to make Recipe</li>
+                <li>Save your Favourite Recipe</li>
+                <li>Download your Recipe</li>
+            </ul>
+        </div>
+    </div>
+</div>
